@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>SPPU TE-IT Dashboard</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"> SPPU TE-IT </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#"> Home </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#subjects"> Subjects </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#details"> Details </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <header>
+      <div class="container text-center">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/en/f/f6/Savitribai_Phule_Pune_University_Logo.png"
+          class="logo mb-3"
+          alt="SPPU Logo"
+        />
+
+        <h1>Savitribai Phule Pune University</h1>
+
+        <h3>Third Year Information Technology</h3>
+
+        <p>Semester V and VI Syllabus Dashboard</p>
+      </div>
+    </header>
+
+    <!-- Subject Cards -->
+    <section class="container mt-5" id="subjects">
+      <h2 class="text-center mb-4">TE-IT Subjects</h2>
+
+      <div class="row g-4">
+        <!-- TOC -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop"
+              class="card-img-top"
+              alt="TOC"
+            />
+
+            <div class="card-body text-center">
+              <h5>Theory of Computation</h5>
+
+              <p>Automata, Grammar and Turing Machine concepts.</p>
+
+              <button
+                class="btn btn-primary"
+                onclick="showSyllabus('Theory of Computation')"
+              >
+                View Syllabus
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- OS -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop"
+              class="card-img-top"
+              alt="OS"
+            />
+
+            <div class="card-body text-center">
+              <h5>Operating Systems</h5>
+
+              <p>Process management and memory management concepts.</p>
+
+              <button
+                class="btn btn-primary"
+                onclick="showSyllabus('Operating Systems')"
+              >
+                View Syllabus
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ML -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?q=80&w=1200&auto=format&fit=crop"
+              class="card-img-top"
+              alt="ML"
+            />
+
+            <div class="card-body text-center">
+              <h5>Machine Learning</h5>
+
+              <p>Regression, Classification and Neural Networks.</p>
+
+              <button
+                class="btn btn-primary"
+                onclick="showSyllabus('Machine Learning')"
+              >
+                View Syllabus
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- HCI -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop"
+              class="card-img-top"
+              alt="HCI"
+            />
+
+            <div class="card-body text-center">
+              <h5>Human Computer Interaction</h5>
+
+              <p>User centered design and interface evaluation.</p>
+
+              <button
+                class="btn btn-primary"
+                onclick="showSyllabus('Human Computer Interaction')"
+              >
+                View Syllabus
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CN -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop"
+              class="card-img-top"
+              alt="CN"
+            />
+
+            <div class="card-body text-center">
+              <h5>Computer Networks & Security</h5>
+
+              <p>Networking and security fundamentals.</p>
+
+              <button
+                class="btn btn-primary"
+                onclick="showSyllabus('Computer Networks & Security')"
+              >
+                View Syllabus
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- WAD -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=1200&auto=format&fit=crop"
+              class="card-img-top"
+              alt="WAD"
+            />
+
+            <div class="card-body text-center">
+              <h5>Web Application Development</h5>
+
+              <p>Frontend and backend web development.</p>
+
+              <button
+                class="btn btn-primary"
+                onclick="showSyllabus('Web Application Development')"
+              >
+                View Syllabus
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Syllabus Details -->
+    <section class="container mt-5" id="details">
+      <h2 class="text-center mb-4">Subject Details</h2>
+
+      <div class="card p-4">
+        <p id="syllabusResult" class="fs-5 text-secondary">
+          Click on any button to display syllabus details.
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2026 Savitribai Phule Pune University</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
+<!-- script.js -->
+ function showSyllabus(subject) {
+  let syllabus = "";
+
+  if (subject === "Theory of Computation") {
+    syllabus =
+      "Topics: Finite Automata, Regular Expressions, CFG, PDA, Turing Machine, Computational Complexity.";
+  } else if (subject === "Operating Systems") {
+    syllabus =
+      "Topics: Process Management, Concurrency Control, Memory Management, File Management, Deadlocks.";
+  } else if (subject === "Machine Learning") {
+    syllabus =
+      "Topics: Regression, Classification, Decision Trees, Clustering, Neural Networks.";
+  } else if (subject === "Human Computer Interaction") {
+    syllabus =
+      "Topics: User Centered Design, HCI Models, Prototyping, Usability Testing, Future Trends.";
+  } else if (subject === "Computer Networks & Security") {
+    syllabus =
+      "Topics: Network Layers, Routing, TCP/IP, Cryptography, Network Security.";
+  } else if (subject === "Web Application Development") {
+    syllabus =
+      "Topics: HTML, CSS, JavaScript, Bootstrap, PHP, Database Connectivity.";
+  }
+
+  document.getElementById("syllabusResult").innerHTML =
+    "<strong>" + subject + "</strong><br><br>" + syllabus;
+}
+
+
+<!-- style.css -->
+ body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+
+header {
+  background-color: #0d6efd;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+.logo {
+  width: 120px;
+  height: 120px;
+}
+
+.card {
+  border: 1px solid #ddd;
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+footer {
+  background-color: #212529;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
